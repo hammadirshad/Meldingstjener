@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MsgHead xsi:schemaLocation="http://www.kith.no/xmlstds/msghead/2006-05-24 MsgHead-v1_2.xsd" xmlns="http://www.kith.no/xmlstds/msghead/2006-05-24" xmlns:xsd="http://www.w3.org/2001/XMLSchema.xsd" xmlns:hcp="urn:dips-healthcommunication-healthcareparty" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <MsgInfo>
+    <Type V="DIALOG_FORESPORSEL" DN="Forespørsel" />
+    <MIGversion>v1.2 2006-05-24</MIGversion>
+    <GenDate>2026-04-30T10:52:10</GenDate>
+    <MsgId>618255cc-155e-49fc-a3ad-90e8432b8479</MsgId>
+    <Ack V="J" DN="Ja" />
+    <Sender>
+      <Organisation>
+        <OrganisationName>FOLKEHELSEINSTITUTTET AVD KREFTREGISTERET</OrganisationName>
+        <Ident>
+          <Id>96084</Id>
+          <TypeId V="HER" S="2.16.578.1.12.4.1.1.9051" DN="HER-id" />
+        </Ident>
+        <Organisation>
+          <OrganisationName>Kreftregistrene, Meldingstjener EDI 2.0</OrganisationName>
+          <Ident>
+            <Id>8143720</Id>
+            <TypeId V="HER" S="2.16.578.1.12.4.1.1.9051" DN="HER-id" />
+          </Ident>
+        </Organisation>
+      </Organisation>
+    </Sender>
+    <Receiver>
+      <ComMethod V="EDI" DN="EDI" />
+      <Organisation>
+        <OrganisationName>FOLKEHELSEINSTITUTTET AVD KREFTREGISTERET</OrganisationName>
+        <Ident>
+          <Id>96084</Id>
+          <TypeId V="HER" S="2.16.578.1.12.4.1.1.9051" DN="HER-id" />
+        </Ident>
+        <Organisation>
+          <OrganisationName>Kreftregistrene, Tarmscreening (testedi)</OrganisationName>
+          <Ident>
+            <Id>8139401</Id>
+            <TypeId V="HER" S="2.16.578.1.12.4.1.1.9051" DN="HER-id" />
+          </Ident>
+        </Organisation>
+      </Organisation>
+    </Receiver>
+    <Patient>
+      <FamilyName>PRIKKETE</FamilyName>
+      <GivenName>JAK</GivenName>
+      <Ident>
+        <Id>26816899183</Id>
+        <TypeId V="FNR" S="2.16.578.1.12.4.1.1.8116" DN="Fødselsnummer" />
+      </Ident>
+    </Patient>
+  </MsgInfo>
+  <Document>
+    <RefDoc>
+      <IssueDate V="2026-04-24T14:55:11+02:00" />
+      <MsgType V="XML" DN="XML-instans" />
+      <Content>
+        <Dialogmelding xsi:schemaLocation="http://www.kith.no/xmlstds/dialog/2006-10-11 dialogmelding.xsd" xmlns="http://www.kith.no/xmlstds/dialog/2006-10-11">
+          <Foresporsel>
+            <TypeForesp S="2.16.578.1.12.4.1.1.9154" V="99" DN="Annen henvendelse" />
+            <Sporsmal>TEST using EDI 2.0 - 30.04.2026</Sporsmal>
+            <RollerRelatertNotat>
+              <RolleNotat V="1" DN="Forfatter" S="2.16.578.1.12.4.1.1.9057" />
+              <HealthcareProfessional>
+                <FamilyName>110-C</FamilyName>
+                <GivenName>Olav</GivenName>
+              </HealthcareProfessional>
+            </RollerRelatertNotat>
+          </Foresporsel>
+        </Dialogmelding>
+      </Content>
+    </RefDoc>
+  </Document>
+</MsgHead>

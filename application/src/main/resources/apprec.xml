@@ -1,0 +1,43 @@
+<AppRec xsi:schemaLocation="http://www.kith.no/xmlstds/apprec/2012-02-15 AppRec-v1.1.xsd" xmlns="http://www.kith.no/xmlstds/apprec/2012-02-15" xmlns:ns2="http://www.kith.no/xmlstds/felleskomponent1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <MsgType V="APPREC" DN="Applikasjonskvittering"/>
+  <MIGversion>v1.1 2012-02-15</MIGversion>
+  <GenDate>2026-05-16T18:04:20.441+02:00</GenDate>
+  <Id>1cf6471e-343e-461f-88a8-eb9523266b1b</Id>
+  <Sender>
+    <Role V="PRIM" DN="Primærmottaker"/>
+    <HCP>
+      <Inst>
+        <Name>FOLKEHELSEINSTITUTTET AVD KREFTREGISTERET</Name>
+        <Id>96084</Id>
+        <TypeId V="HER" DN="HER-id"/>
+        <Dept>
+          <Name>Meldingstjener</Name>
+          <Id>8143720</Id>
+          <TypeId V="HER" DN="HER-id"/>
+        </Dept>
+      </Inst>
+    </HCP>
+  </Sender>
+  <Receiver>
+    <Role V="AVS" DN="Avsender"/>
+    <HCP>
+      <Inst>
+        <Name>FOLKEHELSEINSTITUTTET AVD KREFTREGISTERET</Name>
+        <Id>96084</Id>
+        <TypeId V="HER" DN="HER-id"/>
+        <Dept>
+          <Name>Tarmscreening (testedi)</Name>
+          <Id>8139401</Id>
+          <TypeId V="HER" DN="HER-id"/>
+        </Dept>
+      </Inst>
+    </HCP>
+  </Receiver>
+  <Status V="2" DN="Avvist"/>
+  <Error V="E30" S="2.16.578.1.12.4.1.1.8221" DN="Melding med ukjent fødselsnummer. Årsaken: Data ikke funnet i databasen: Fant ikke person med gitt fødselsnr"/>
+  <OriginalMsgId>
+    <MsgType V="DIALOG_FORESPORSEL" DN="Forespørsel"/>
+    <IssueDate>2026-04-30T10:52:10.000+02:00</IssueDate>
+    <Id>618255cc-155e-49fc-a3ad-90e8432b8479</Id>
+  </OriginalMsgId>
+</AppRec>

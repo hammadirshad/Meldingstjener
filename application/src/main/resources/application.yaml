@@ -1,0 +1,41 @@
+spring:
+  security:
+    oauth2:
+      client:
+        detail:
+          registration:
+            msh:
+              private-key: ${helseid.private-key}
+              key-id: ${helseid.key-id}
+            cp:
+              private-key: ${helseid.private-key}
+              key-id: ${helseid.key-id}
+        registration:
+          msh:
+            client-authentication-method: private_key_jwt
+            authorization-grant-type: client_credentials
+            scope: [ 'nhn:msh/api' ]
+            client-id: ${helseid.client-id}
+            client-name: ${helseid.registration-name.msh}
+          cp:
+            client-authentication-method: private_key_jwt
+            authorization-grant-type: client_credentials
+            scope: [ 'nhn:communicationparty/read' ]
+            client-id: ${helseid.client-id}
+            client-name: ${helseid.registration-name.cp}
+        provider:
+          msh:
+            issuer-uri: ${helseid.sts.uri}
+            token-uri: ${helseid.sts.uri}/connect/token
+          cp:
+            issuer-uri: ${helseid.sts.uri}
+            token-uri: ${helseid.sts.uri}/connect/token
+helseid:
+  private-key: xxx
+  key-id: xxx
+  client-id: xxx
+  registration-name:
+    msh: msh
+    cp: cp
+  sts:
+    uri: https://helseid-sts.test.nhn.no
